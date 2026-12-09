@@ -1,0 +1,4 @@
+A research agent usually follows four steps: plan the question, gather evidence with tools, check whether the evidence is enough, and write an answer with sources.
+Limiting the number of research loops prevents endless searching and controls cost.
+Every tool result should carry its source, such as a URL or a file name, so the final answer can cite it.
+Tools should fail gracefully: if web search is down, the agent should fall back to local documents and tell the user.

@@ -1,0 +1,5 @@
+LangGraph is a library for building stateful, multi-step agent workflows as graphs.
+A graph is made of nodes (Python functions) and edges (the order in which nodes run).
+Conditional edges let the program choose the next node based on the current state.
+State is a shared object that every node reads and updates.
+Checkpointers save the state after each step, so a conversation can continue later using a thread id.

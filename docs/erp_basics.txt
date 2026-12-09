@@ -1,0 +1,4 @@
+ERP (Enterprise Resource Planning) software connects finance, inventory, sales and purchasing in one system.
+WMS (Warehouse Management System) tracks stock locations and movements inside a warehouse.
+MES (Manufacturing Execution System) monitors and controls production on the factory floor.
+Autonomous enterprise systems try to automate routine, repetitive work in these systems so people can focus on higher-value tasks.
